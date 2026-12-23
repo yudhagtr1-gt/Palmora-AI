@@ -1,0 +1,450 @@
+{
+  "evaluated_at": "2026-12-23T14:09:48",
+  "model_path": "models/svm_model.pkl",
+  "test_samples": 710,
+  "class_names": [
+    "Boron",
+    "Healthy",
+    "Kalium",
+    "Mg",
+    "Nitrogen"
+  ],
+  "feature_mode": "hog_color",
+  "feature_dim": 3910,
+  "best_kernel": "rbf",
+  "best_params": {
+    "svm__C": 5.0,
+    "svm__gamma": "scale",
+    "svm__kernel": "rbf"
+  },
+  "calibration_method": "FrozenEstimator + sigmoid (Platt Scaling pada VALID)",
+  "support_vectors": {
+    "total_support_vectors": 5395,
+    "train_samples": 5984,
+    "support_vector_ratio_pct": 90.16,
+    "per_class": {
+      "Boron": 712,
+      "Healthy": 1211,
+      "Kalium": 1119,
+      "Mg": 1227,
+      "Nitrogen": 1126
+    }
+  },
+  "raw_svm_test_metrics": {
+    "accuracy": 0.8183,
+    "precision_macro": 0.8019,
+    "recall_macro": 0.794,
+    "f1_macro": 0.7967,
+    "precision_weighted": 0.8212,
+    "recall_weighted": 0.8183,
+    "f1_weighted": 0.8187
+  },
+  "calibrated_test_metrics": {
+    "accuracy": 0.8183,
+    "f1_macro": 0.7966,
+    "f1_weighted": 0.8185,
+    "log_loss": 0.7713,
+    "multiclass_brier": 0.3218,
+    "roc_auc_ovr_macro": 0.9293,
+    "roc_auc_per_class": {
+      "Boron": 0.9124,
+      "Healthy": 0.9764,
+      "Kalium": 0.9053,
+      "Mg": 0.8894,
+      "Nitrogen": 0.9628
+    }
+  },
+  "decision_agreement_raw_vs_calibrated": 0.9986,
+  "valid_vs_test_comparison": {
+    "valid_accuracy": 0.8272,
+    "test_accuracy": 0.8183,
+    "accuracy_diff": -0.0089,
+    "valid_f1_macro": 0.8053,
+    "test_f1_macro": 0.7967,
+    "f1_macro_diff": -0.0086,
+    "valid_log_loss": 0.6778,
+    "test_log_loss": 0.7713
+  },
+  "per_class_metrics": {
+    "Boron": {
+      "precision": 0.725,
+      "recall": 0.6304,
+      "f1_score": 0.6744,
+      "support": 92
+    },
+    "Healthy": {
+      "precision": 0.9441,
+      "recall": 0.9337,
+      "f1_score": 0.9389,
+      "support": 181
+    },
+    "Kalium": {
+      "precision": 0.7348,
+      "recall": 0.7239,
+      "f1_score": 0.7293,
+      "support": 134
+    },
+    "Mg": {
+      "precision": 0.6731,
+      "recall": 0.7664,
+      "f1_score": 0.7167,
+      "support": 137
+    },
+    "Nitrogen": {
+      "precision": 0.9325,
+      "recall": 0.9157,
+      "f1_score": 0.924,
+      "support": 166
+    }
+  },
+  "classification_report_text": "              precision    recall  f1-score   support\n\n       Boron     0.7250    0.6304    0.6744        92\n     Healthy     0.9441    0.9337    0.9389       181\n      Kalium     0.7348    0.7239    0.7293       134\n          Mg     0.6731    0.7664    0.7167       137\n    Nitrogen     0.9325    0.9157    0.9240       166\n\n    accuracy                         0.8183       710\n   macro avg     0.8019    0.7940    0.7967       710\nweighted avg     0.8212    0.8183    0.8187       710\n",
+  "confusion_matrix_counts": [
+    [
+      58,
+      2,
+      14,
+      18,
+      0
+    ],
+    [
+      6,
+      169,
+      3,
+      3,
+      0
+    ],
+    [
+      5,
+      3,
+      97,
+      25,
+      4
+    ],
+    [
+      7,
+      4,
+      14,
+      105,
+      7
+    ],
+    [
+      4,
+      1,
+      4,
+      5,
+      152
+    ]
+  ],
+  "confusion_matrix_normalized": [
+    [
+      0.6304,
+      0.0217,
+      0.1522,
+      0.1957,
+      0.0
+    ],
+    [
+      0.0331,
+      0.9337,
+      0.0166,
+      0.0166,
+      0.0
+    ],
+    [
+      0.0373,
+      0.0224,
+      0.7239,
+      0.1866,
+      0.0299
+    ],
+    [
+      0.0511,
+      0.0292,
+      0.1022,
+      0.7664,
+      0.0511
+    ],
+    [
+      0.0241,
+      0.006,
+      0.0241,
+      0.0301,
+      0.9157
+    ]
+  ],
+  "top_misclassifications": [
+    {
+      "true_label": "Kalium",
+      "predicted_label": "Mg",
+      "count": 25,
+      "pct_of_true_class": 18.66
+    },
+    {
+      "true_label": "Boron",
+      "predicted_label": "Mg",
+      "count": 18,
+      "pct_of_true_class": 19.57
+    },
+    {
+      "true_label": "Boron",
+      "predicted_label": "Kalium",
+      "count": 14,
+      "pct_of_true_class": 15.22
+    },
+    {
+      "true_label": "Mg",
+      "predicted_label": "Kalium",
+      "count": 14,
+      "pct_of_true_class": 10.22
+    },
+    {
+      "true_label": "Mg",
+      "predicted_label": "Boron",
+      "count": 7,
+      "pct_of_true_class": 5.11
+    },
+    {
+      "true_label": "Mg",
+      "predicted_label": "Nitrogen",
+      "count": 7,
+      "pct_of_true_class": 5.11
+    },
+    {
+      "true_label": "Healthy",
+      "predicted_label": "Boron",
+      "count": 6,
+      "pct_of_true_class": 3.31
+    },
+    {
+      "true_label": "Kalium",
+      "predicted_label": "Boron",
+      "count": 5,
+      "pct_of_true_class": 3.73
+    },
+    {
+      "true_label": "Nitrogen",
+      "predicted_label": "Mg",
+      "count": 5,
+      "pct_of_true_class": 3.01
+    },
+    {
+      "true_label": "Kalium",
+      "predicted_label": "Nitrogen",
+      "count": 4,
+      "pct_of_true_class": 2.99
+    }
+  ],
+  "ablation_results": [
+    {
+      "mode": "hog_only",
+      "n_features": 3780,
+      "kernel": "linear",
+      "params": {
+        "kernel": "linear",
+        "C": 0.1
+      },
+      "valid_accuracy": 0.5415,
+      "valid_f1_macro": 0.5147,
+      "valid_f1_weighted": 0.5394,
+      "train_time_sec": 56.86
+    },
+    {
+      "mode": "hog_only",
+      "n_features": 3780,
+      "kernel": "rbf",
+      "params": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "valid_accuracy": 0.6912,
+      "valid_f1_macro": 0.6728,
+      "valid_f1_weighted": 0.6929,
+      "train_time_sec": 83.07
+    },
+    {
+      "mode": "color_only",
+      "n_features": 130,
+      "kernel": "linear",
+      "params": {
+        "kernel": "linear",
+        "C": 0.1
+      },
+      "valid_accuracy": 0.8246,
+      "valid_f1_macro": 0.8046,
+      "valid_f1_weighted": 0.8262,
+      "train_time_sec": 0.56
+    },
+    {
+      "mode": "color_only",
+      "n_features": 130,
+      "kernel": "rbf",
+      "params": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "valid_accuracy": 0.9016,
+      "valid_f1_macro": 0.8892,
+      "valid_f1_weighted": 0.9022,
+      "train_time_sec": 0.81
+    },
+    {
+      "mode": "hog_color",
+      "n_features": 3910,
+      "kernel": "linear",
+      "params": {
+        "kernel": "linear",
+        "C": 0.1
+      },
+      "valid_accuracy": 0.7382,
+      "valid_f1_macro": 0.7113,
+      "valid_f1_weighted": 0.7374,
+      "train_time_sec": 41.82
+    },
+    {
+      "mode": "hog_color",
+      "n_features": 3910,
+      "kernel": "rbf",
+      "params": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "valid_accuracy": 0.799,
+      "valid_f1_macro": 0.7789,
+      "valid_f1_weighted": 0.8022,
+      "train_time_sec": 71.82
+    }
+  ],
+  "grid_results_top": [
+    {
+      "rank": 1,
+      "params": {
+        "svm__C": 5.0,
+        "svm__gamma": "scale",
+        "svm__kernel": "rbf"
+      },
+      "mean_train_f1_macro": 0.9998,
+      "mean_cv_f1_macro": 0.774,
+      "std_cv_f1_macro": 0.0087,
+      "mean_fit_time_sec": 204.25
+    },
+    {
+      "rank": 1,
+      "params": {
+        "svm__C": 10.0,
+        "svm__gamma": "scale",
+        "svm__kernel": "rbf"
+      },
+      "mean_train_f1_macro": 0.9998,
+      "mean_cv_f1_macro": 0.774,
+      "std_cv_f1_macro": 0.0087,
+      "mean_fit_time_sec": 194.14
+    },
+    {
+      "rank": 3,
+      "params": {
+        "svm__C": 5.0,
+        "svm__gamma": 7.7e-05,
+        "svm__kernel": "rbf"
+      },
+      "mean_train_f1_macro": 0.9887,
+      "mean_cv_f1_macro": 0.7598,
+      "std_cv_f1_macro": 0.0083,
+      "mean_fit_time_sec": 144.96
+    },
+    {
+      "rank": 4,
+      "params": {
+        "svm__C": 10.0,
+        "svm__gamma": 7.7e-05,
+        "svm__kernel": "rbf"
+      },
+      "mean_train_f1_macro": 0.9995,
+      "mean_cv_f1_macro": 0.7589,
+      "std_cv_f1_macro": 0.008,
+      "mean_fit_time_sec": 150.43
+    },
+    {
+      "rank": 5,
+      "params": {
+        "svm__C": 1.0,
+        "svm__gamma": "scale",
+        "svm__kernel": "rbf"
+      },
+      "mean_train_f1_macro": 0.9802,
+      "mean_cv_f1_macro": 0.7462,
+      "std_cv_f1_macro": 0.0122,
+      "mean_fit_time_sec": 207.67
+    },
+    {
+      "rank": 6,
+      "params": {
+        "svm__C": 0.001,
+        "svm__kernel": "linear"
+      },
+      "mean_train_f1_macro": 0.9534,
+      "mean_cv_f1_macro": 0.7152,
+      "std_cv_f1_macro": 0.0077,
+      "mean_fit_time_sec": 111.83
+    },
+    {
+      "rank": 7,
+      "params": {
+        "svm__C": 1.0,
+        "svm__kernel": "linear"
+      },
+      "mean_train_f1_macro": 0.9998,
+      "mean_cv_f1_macro": 0.7037,
+      "std_cv_f1_macro": 0.0071,
+      "mean_fit_time_sec": 119.46
+    },
+    {
+      "rank": 7,
+      "params": {
+        "svm__C": 0.01,
+        "svm__kernel": "linear"
+      },
+      "mean_train_f1_macro": 0.9998,
+      "mean_cv_f1_macro": 0.7037,
+      "std_cv_f1_macro": 0.0071,
+      "mean_fit_time_sec": 117.96
+    },
+    {
+      "rank": 7,
+      "params": {
+        "svm__C": 0.1,
+        "svm__kernel": "linear"
+      },
+      "mean_train_f1_macro": 0.9998,
+      "mean_cv_f1_macro": 0.7037,
+      "std_cv_f1_macro": 0.0071,
+      "mean_fit_time_sec": 121.05
+    },
+    {
+      "rank": 10,
+      "params": {
+        "svm__C": 5.0,
+        "svm__gamma": 0.000639,
+        "svm__kernel": "rbf"
+      },
+      "mean_train_f1_macro": 0.9998,
+      "mean_cv_f1_macro": 0.702,
+      "std_cv_f1_macro": 0.0092,
+      "mean_fit_time_sec": 222.12
+    }
+  ],
+  "dataset_splits": {
+    "train": 5984,
+    "valid": 1169,
+    "test_held_out": 710
+  },
+  "saved_plots": [
+    "assets/evaluation/ablation_and_tuning.png",
+    "assets/evaluation/confusion_matrix.png",
+    "assets/evaluation/error_analysis.png",
+    "assets/evaluation/per_class_metrics.png",
+    "assets/evaluation/roc_curves.png"
+  ]
+}
