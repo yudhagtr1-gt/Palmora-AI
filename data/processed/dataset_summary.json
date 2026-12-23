@@ -1,0 +1,58 @@
+{
+  "class_names": [
+    "Boron",
+    "Healthy",
+    "Kalium",
+    "Mg",
+    "Nitrogen"
+  ],
+  "strategy": "bounding_box_crop_with_5pct_padding",
+  "padding_ratio": 0.05,
+  "min_area_ratio": 0.01,
+  "min_side_px": 16,
+  "leakage_check": {
+    "cross_split_exact_md5": 0,
+    "cross_split_rf_base": 0,
+    "skipped_duplicate_images": 0
+  },
+  "splits": {
+    "train": {
+      "source_images_used": 5387,
+      "total_crops": 5984,
+      "per_class": {
+        "Boron": 714,
+        "Healthy": 1540,
+        "Kalium": 1143,
+        "Mg": 1230,
+        "Nitrogen": 1357
+      }
+    },
+    "valid": {
+      "source_images_used": 1063,
+      "total_crops": 1169,
+      "per_class": {
+        "Boron": 145,
+        "Healthy": 299,
+        "Kalium": 222,
+        "Mg": 246,
+        "Nitrogen": 257
+      }
+    },
+    "test": {
+      "source_images_used": 638,
+      "total_crops": 710,
+      "per_class": {
+        "Boron": 92,
+        "Healthy": 181,
+        "Kalium": 134,
+        "Mg": 137,
+        "Nitrogen": 166
+      }
+    }
+  },
+  "skipped_boxes": {
+    "too_small_or_zero_area": 4
+  },
+  "polygon_converted": 1,
+  "total_samples": 7863
+}

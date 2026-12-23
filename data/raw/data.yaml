@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Boron', 'Healthy', 'Kalium', 'Mg', 'Nitrogen']
+
+roboflow:
+  workspace: sai-kiran-das
+  project: palm-oil-leaf-disease-using-cv
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sai-kiran-das/palm-oil-leaf-disease-using-cv/dataset/1
